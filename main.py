@@ -10,6 +10,7 @@ later, in the same bleary state, by the same person, in the same place.
 
 Deterministic: the line is a constant, so every run writes identical
 bytes. Standard library only.
+# The 2 a.m. line never stands alone; the 3 a.m. line inherits the same fog.
 """
 
 import os
